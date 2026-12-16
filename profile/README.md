@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SeOne-Labs/.github/main/assets/seone-banner.jpeg" alt="SeOne-Labs" width="100%">
+</p>
+
 # SeOne-Labs
 
 Open-source developer tools, security utilities, and web infrastructure packages.
