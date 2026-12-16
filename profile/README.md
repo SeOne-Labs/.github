@@ -9,6 +9,6 @@ QuantShield builds **QShield**, a toolkit for teams planning a post-quantum migr
 
 A browser can negotiate hybrid key exchange with a CDN while the CDN's connection to the origin remains unknown. QShield reports those two connections separately.
 
-**Private beta** &middot; Monitor only &middot; No public package yet
+**Public beta (`0.5.0-beta.1`)** &middot; Monitor-only &middot; `npm install qshield@beta`
 
-[Explore QShield](https://github.com/QuantShield/qshield) &nbsp; / &nbsp; [Read a sample report](https://github.com/QuantShield/qshield/blob/main/REPORT.md) &nbsp; / &nbsp; [Panduan Indonesia](https://github.com/QuantShield/qshield/blob/main/README.id.md)
+[English](https://github.com/QuantShield/qshield) &nbsp; / &nbsp; [Indonesia](https://github.com/QuantShield/qshield/blob/main/README.id.md) &nbsp; / &nbsp; [中文](https://github.com/QuantShield/qshield/blob/main/README.zh-CN.md) &nbsp; / &nbsp; [Sample report](https://github.com/QuantShield/qshield/blob/main/REPORT.md)
