@@ -1,4 +1,4 @@
-# ONDev-Labs
+# SeOne-Labs
 
 Open-source developer tools, security utilities, and web infrastructure packages.
 
@@ -6,7 +6,7 @@ Open-source developer tools, security utilities, and web infrastructure packages
 
 | Project | Description | Package | Docs |
 |---|---|---|---|
-| **[QShield](https://github.com/ONDev-Labs/qshield)** | Post-quantum hybrid TLS readiness monitor, static AST crypto audit, and policy simulator for Node.js, Next.js, and Express. | `npm install qshield@beta` | [EN](https://github.com/ONDev-Labs/qshield) &middot; [ID](https://github.com/ONDev-Labs/qshield/blob/main/README.id.md) &middot; [中文](https://github.com/ONDev-Labs/qshield/blob/main/README.zh-CN.md) |
+| **[QShield](https://github.com/SeOne-Labs/qshield)** | Post-quantum hybrid TLS readiness monitor, static AST crypto audit, and policy simulator for Node.js, Next.js, and Express. | `npm install qshield@beta` | [EN](https://github.com/SeOne-Labs/qshield) &middot; [ID](https://github.com/SeOne-Labs/qshield/blob/main/README.id.md) &middot; [中文](https://github.com/SeOne-Labs/qshield/blob/main/README.zh-CN.md) |
 
 ## Principles
 
@@ -16,5 +16,5 @@ Open-source developer tools, security utilities, and web infrastructure packages
 
 ## Maintainer & Security
 
-Maintained by [@onenotdev](https://github.com/onenotdev).  
-For security reports, please follow the [security policy](https://github.com/ONDev-Labs/qshield/blob/main/SECURITY.md) rather than opening public issues.
+Maintained by [@xseone](https://github.com/xseone).  
+For security reports, please follow the [security policy](https://github.com/SeOne-Labs/qshield/blob/main/SECURITY.md) rather than opening public issues.
