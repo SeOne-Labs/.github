@@ -1,14 +1,20 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ONDev-Labs/qshield/main/assets/lockup-dark.png">
-  <img src="https://raw.githubusercontent.com/ONDev-Labs/qshield/main/assets/lockup-light.png" width="260" alt="QShield">
-</picture>
+# ONDev-Labs
 
-## Which connections use hybrid TLS?
+Open-source developer tools, security utilities, and web infrastructure packages.
 
-ONDev-Labs builds **QShield**, a toolkit for teams planning a post-quantum migration. It helps developers check runtime capabilities, review evidence from each TLS connection and simulate stricter policies.
+## Projects
 
-A browser can negotiate hybrid key exchange with a CDN while the CDN's connection to the origin remains unknown. QShield reports those two connections separately.
+| Project | Description | Package | Docs |
+|---|---|---|---|
+| **[QShield](https://github.com/ONDev-Labs/qshield)** | Post-quantum hybrid TLS readiness monitor, static AST crypto audit, and policy simulator for Node.js, Next.js, and Express. | `npm install qshield@beta` | [EN](https://github.com/ONDev-Labs/qshield) &middot; [ID](https://github.com/ONDev-Labs/qshield/blob/main/README.id.md) &middot; [中文](https://github.com/ONDev-Labs/qshield/blob/main/README.zh-CN.md) |
 
-**Public beta (`0.5.0-beta.1`)** &middot; Monitor-only &middot; `npm install qshield@beta`
+## Principles
 
-[English](https://github.com/ONDev-Labs/qshield) &nbsp; / &nbsp; [Indonesia](https://github.com/ONDev-Labs/qshield/blob/main/README.id.md) &nbsp; / &nbsp; [中文](https://github.com/ONDev-Labs/qshield/blob/main/README.zh-CN.md) &nbsp; / &nbsp; [Sample report](https://github.com/ONDev-Labs/qshield/blob/main/REPORT.md)
+- **Inspect before acting** — default to read-only checks, dry-run previews, and reversible changes.
+- **Minimal footprint** — keep dependencies lean and avoid mutating host projects unexpectedly.
+- **Clear boundaries** — separate static inspection, simulation, and live enforcement.
+
+## Maintainer & Security
+
+Maintained by [@onenotdev](https://github.com/onenotdev).  
+For security reports, please follow the [security policy](https://github.com/ONDev-Labs/qshield/blob/main/SECURITY.md) rather than opening public issues.
