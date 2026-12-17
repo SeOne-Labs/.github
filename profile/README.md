@@ -4,13 +4,17 @@
 
 # SeOne-Labs
 
+[![Profile Views](https://komarev.com/ghpvc/?username=SeOne-Labs&label=Profile%20Views&color=00EBC4&style=flat)](https://github.com/SeOne-Labs)
+[![npm downloads](https://img.shields.io/npm/dt/qshield?label=qshield%20downloads&color=00EBC4)](https://www.npmjs.com/package/qshield)
+[![GitHub followers](https://img.shields.io/github/followers/xseone?label=maintainer&style=flat)](https://github.com/xseone)
+
 Open-source developer tools, security utilities, and web infrastructure packages.
 
 ## Projects
 
 | Project | Description | Package | Docs |
 |---|---|---|---|
-| **[QShield](https://github.com/SeOne-Labs/qshield)** | Post-quantum hybrid TLS readiness monitor, static AST crypto audit, and policy simulator for Node.js, Next.js, and Express. | `npm install qshield@beta` | [EN](https://github.com/SeOne-Labs/qshield) &middot; [ID](https://github.com/SeOne-Labs/qshield/blob/main/README.id.md) &middot; [中文](https://github.com/SeOne-Labs/qshield/blob/main/README.zh-CN.md) |
+| **[QShield](https://github.com/SeOne-Labs/qshield)** | Post-quantum hybrid TLS readiness monitor, static AST crypto audit, and policy simulator for Node.js, Next.js, Express, Fastify, Hono, and Cloudflare Workers. | `npm install qshield` | [EN](https://github.com/SeOne-Labs/qshield) &middot; [ID](https://github.com/SeOne-Labs/qshield/blob/main/README.id.md) &middot; [中文](https://github.com/SeOne-Labs/qshield/blob/main/README.zh-CN.md) |
 
 ## Principles
 
